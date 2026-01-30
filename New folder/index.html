@@ -1,0 +1,702 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<!-- saved from url=(0052)https://student.aabu.edu.jo/nreg//StdStatus_view.jsp -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./برنامج طالب_files/bootstrap.css">
+        <link rel="stylesheet" href="./برنامج طالب_files/user.css">
+        <title> برنامج طالب </title>
+        <meta name="description" content="">
+        <meta name="keywords" content="al, bayt, university, Mafraq, Jordan, Students Portals">
+        <script type="text/javascript" language="javascript" src="./برنامج طالب_files/Validate.js.download"></script>
+        <script type="text/javascript" language="javascript" src="./برنامج طالب_files/LoginCheck.js.download"></script>
+        <script type="text/javascript" language="javascript" src="./برنامج طالب_files/numberonly.js.download"></script>
+        <link rel="stylesheet" type="text/css" href="./برنامج طالب_files/floatbox.css">
+        <script type="text/javascript" src="./برنامج طالب_files/floatbox.js.download"></script>
+        <!-- New Calender -->
+        <link rel="stylesheet" type="text/css" href="./برنامج طالب_files/jscal2.css">
+        <link rel="stylesheet" type="text/css" href="./برنامج طالب_files/border-radius.css">
+        <link rel="stylesheet" type="text/css" href="./برنامج طالب_files/gold.css">
+        <script type="text/javascript" src="./برنامج طالب_files/jscal2.js.download"></script>
+        <script type="text/javascript" src="./برنامج طالب_files/ar.js.download"></script>
+        <script type="text/javascript" src="./برنامج طالب_files/ajax.js.download"></script>
+        <script type="text/javascript" src="./برنامج طالب_files/floating-1.2.js.download"></script>
+        <script src="./برنامج طالب_files/jquery-2.1.1.min.js.download" type="text/javascript"></script>
+        <script src="./برنامج طالب_files/jquery.validate.min.js.download" type="text/javascript"></script>
+        <script type="text/javascript" language="javascript" src="./برنامج طالب_files/validator-pattern.js.download"></script>
+        <script src="./برنامج طالب_files/jquery-ui.min.js.download" type="text/javascript"></script>
+        <link href="./برنامج طالب_files/uploadfile.css" rel="stylesheet" type="text/css">
+        <script src="./برنامج طالب_files/jquery.uploadfile.min.js.download" type="text/javascript"></script>
+        <script type="text/javascript">
+            $(document).ready(function () {
+                var requestedPage = document.location.href.match(/[^\/]+$/)[0];
+                var ajaxObjects = new Array();
+                var ajaxIndex = ajaxObjects.length;
+                var res;
+                ajaxObjects[ajaxIndex] = new sack();
+                ajaxObjects[ajaxIndex].requestFile = '/nreg/loadstdmsg.jsp';
+                ajaxObjects[ajaxIndex].onCompletion = function () {
+                    res = ajaxObjects[ajaxIndex].response.trim();
+                    var response_date = res.split('^&^');
+                    if (eval(response_date[0]) > 0) {
+                        if (requestedPage === "ShowAllmsg.jsp") {
+                            $("#myModal").modal('hide');
+                        } else {
+                            var d = document.createElement('p');
+                            d.id = "new1";
+                            d.innerHTML = "<img width='10%' src='images/messages/mail__unread__message__envelope-256.png'/>  يـــــوجــــد لـــديـــك " + response_date[0] + "رســــائـــل   ";
+                            var p = document.getElementById('old');
+                            p.appendChild(d);
+                            $("#myModal").modal('show');
+                        }
+                    } else {
+                        $("#myModal").modal('hide');
+                    }
+                };
+                ajaxObjects[ajaxIndex].runAJAX();
+            });
+        </script>
+    <script type="text/javascript" src="./برنامج طالب_files/core.js.download"></script><script type="text/javascript" src="./برنامج طالب_files/mousedownHandler.js.download"></script><script type="text/javascript" src="./برنامج طالب_files/resizeHandler.js.download"></script><script type="text/javascript" src="./برنامج طالب_files/animations.js.download"></script><script type="text/javascript" src="./برنامج طالب_files/getLeftTop.js.download"></script><script type="text/javascript" src="./برنامج طالب_files/zoomInOut.js.download"></script><script type="text/javascript" src="./برنامج طالب_files/keydownHandler.js.download"></script></head>
+    <body dir="rtl">
+        <div id="content" class="content container-fluid">
+            
+
+
+   <div id="header" class="hed"><img class="img-responsive" src="./برنامج طالب_files/logo.png"></div>
+            <div></div>
+            
+
+
+
+
+    <div style="font-size: 14px;font-family: Tahoma;font-weight: bold; text-align: right;margin-bottom:10px" class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+<!--        <img alt=""  src="/nreg/images/leftarrow.png" align="middle"/>-->
+<img src="data:image/jpg;base64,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" style="display: inline-block;width: 60px;height: 60px;
+                 border-radius: 50%;background-repeat: no-repeat;
+                 background-position: center center;background-size: cover;">
+        <span>محمد بسام فلاح عبابنه</span>
+        <img alt="" src="./برنامج طالب_files/leftarrow.png" align="middle">
+        <span>كلية الامير الحسين بن عبدالله لتكنولوجيا المعلومات</span>
+        <span style="float: left !important"><a class="btn btn-warning" style="text-decoration: none;background-color: #235A5D;color: #EA8F15" href="https://student.aabu.edu.jo/nreg/SignOut"><strong>تسجيل الخروج  <span class="glyphicon glyphicon-log-out"></span></strong></a>
+        </span>
+    </div>
+
+            
+
+
+ 
+    <!--    <nav class="navbar navbar-default" role="navigation">-->
+    <nav class="navbar navbar-default col-lg-2 col-md-3 col-sm-3 ">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navcol-1">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-toggle collapsed" style="text-decoration: none" href="https://student.aabu.edu.jo/nreg/SignOut"><strong>خروج <span class="glyphicon glyphicon-log-out"></span></strong></a>
+            </div>
+            <div class="collapse navbar-collapse" id="navcol-1">
+                <ul class="nav navbar-nav">
+                    
+                        <li class="active" role="presentation"><a href="https://student.aabu.edu.jo/nreg/welcome.jsp">الصفحة الرئيسية</a></li>
+                        
+                        
+                            
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//StdSemester_main.jsp">  البرنامج الدراسي&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//StdStatus_view.jsp">  الوضع الاكاديمي&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//StdFinance.jsp">   الوضع المالي&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//StudentEmail.jsp">   البريد الالكتروني&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//RegPeriodInfo.jsp">  موعد التسجيل&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//FinalExams.jsp">  مواعيد الامتحانات النهائية&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//StdFinVoucher.jsp">  عرض الايصالات المالية&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//LevelExams.jsp">  نتائج امتحانات المستوي&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//ChangePassword.jsp">  تعديل كلمة السر&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//ShowAllmsg.jsp">  الرسائل القصيرة&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//new_email.jsp">  تعديل كلمة السر للبريد الالكتروني&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//ChangeAddr.jsp">  تحديث بيانات العنوان والهاتف&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//stdSanctions.jsp">  العقوبات&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//Reg/drop_st.jsp">  اسقاط المواد&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//StdPlan2.jsp">  الخطة الدراسية&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//stdPhone.jsp">  خدمة تفعيل الهاتف&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//StdDocApp.jsp">  طلب وثائق&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//clearance_order.jsp">  براءة ذمة الطالب&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//mark_review_order.jsp">  تقديم طلب مراجعة علامة&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//incomplete_order.jsp">  تقديم طلب لعذر غير مكتمل&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//transRequ.jsp">  طلب تحويل من تخصص اعلى لادنى&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//AskWeAnswer.jsp">  ابداء ملاحظة/شكوى&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//CoursesEquation.jsp">  طلب معادلة مساقات&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//health_insurance.jsp">  حالة الطالب لغاية التأمين الصحي&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//Withdrawal.jsp">  تأجيل فصل دراسي / دراسات عليا&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//CalculateHourFee.jsp">  حاسبة الرســـوم&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//newStudentIdBach.jsp">  احتساب مواد بكالوريوس&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//commServ/eventsShow.jsp">  خدمة المجتمع&nbsp;</a></li>
+                                
+                            
+                                
+                                <li role="presentation"> <a href="https://student.aabu.edu.jo/nreg//transfarDues.jsp">  نقل مستحقات مالية&nbsp;</a></li>
+                                
+                            
+                        
+                    <li role="presentation"><a href="https://student.aabu.edu.jo/nreg/SignOut">تسجيل خروج</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+            
+                <div class="col-xs-12 col-sm-9 col-md-9 col-lg-10 ">
+                
+                
+
+        <h4 align="center">الوضع الاكاديمي</h4>
+        
+            
+            <hr>
+            <div class="table-responsive">
+                
+<table id="sem_table" style="width:100%" class="display table-striped">
+<caption>
+                        
+                        الفصل الدراسي الثاني
+                        
+                        2026/2025
+                        
+                            
+                                
+                                
+                                    <div class="span6">
+                                        <b> وضع الطالب :</b>
+                                        غ.م
+                                    </div>
+                                
+                            
+                            <hr>
+                        </caption>
+<thead>
+<tr>
+<th class="header">رقم المادة</th>
+<th class="header">اسم المادة</th>
+<th class="header">س.م</th>
+<th class="header">الامتحان الاول</th>
+<th class="header">الامتحان الثاني</th>
+<th class="header">اعمال الفصل </th>
+<th class="header"> العلامة النهائية بالرموز</th>
+<th class="header"> ملاحظات </th>
+<th class="header">ملاحظات</th></tr></thead>
+<tbody>
+<tr class="odd">
+<td>908100</td>
+<td>أساسيات علم البيانات</td>
+<td>3 </td>
+<td>
+                            
+                        </td>
+<td>
+                            
+                        </td>
+<td>
+                            
+                        </td>
+<td>
+                                    
+                                </td>
+<td>
+                                      
+                          
+                           
+                                </td>
+<td> </td></tr>
+<tr class="even">
+<td>5001183</td>
+<td>المهارات الحياتية الجامعية</td>
+<td>3 </td>
+<td>
+                            
+                        </td>
+<td>
+                            
+                        </td>
+<td>
+                            
+                        </td>
+<td>
+                                    
+                                </td>
+<td>
+                                      
+                          
+                           
+                                </td>
+<td> </td></tr>
+<tr class="odd">
+<td>5001189</td>
+<td>الإعاقة و المجتمع</td>
+<td>3 </td>
+<td>
+                            
+                        </td>
+<td>
+                            
+                        </td>
+<td>
+                            
+                        </td>
+<td>
+                                    
+                                </td>
+<td>
+                                      
+                          
+                           
+                                </td>
+<td> </td></tr>
+<tr class="even">
+<td>5002197</td>
+<td>تفاضل وتكامل (1)</td>
+<td>3 </td>
+<td>
+                            
+                        </td>
+<td>
+                            
+                        </td>
+<td>
+                            
+                        </td>
+<td>
+                                    
+                                </td>
+<td>
+                                      
+                          
+                           
+                                </td>
+<td> </td></tr>
+<tr class="odd">
+<td>5002263</td>
+<td>البرمجة الكينونية</td>
+<td>3 </td>
+<td>
+                            
+                        </td>
+<td>
+                            
+                        </td>
+<td>
+                            
+                        </td>
+<td>
+                                    
+                                </td>
+<td>
+                                      
+                          
+                           
+                                </td>
+<td> </td></tr>
+<tr class="even">
+<td>5002264</td>
+<td>مختبر البرمجة الكينونية</td>
+<td>1 </td>
+<td>
+                            
+                        </td>
+<td>
+                            
+                        </td>
+<td>
+                            
+                        </td>
+<td>
+                                    
+                                </td>
+<td>
+                                      
+                          
+                           
+                                </td>
+<td> </td></tr></tbody></table>
+                </div>
+                
+                    
+                    
+                    
+                    
+                   
+                
+            
+            
+            <hr>
+            <div class="table-responsive">
+                
+<table id="sem_table" style="width:100%" class="display table-striped">
+<caption>
+                        الفصل الدراسي الأول
+                        
+                        
+                        2026/2025
+                        
+                            
+                            
+                                <div class="row-fluid">
+                                    <div class="span12">
+                                        <div class="row-fluid">
+                                            <div class="span6">
+                                                <b>
+                                                    الساعات المسجلة
+                                                </b>
+                                                13
+                                            </div>
+                                            <div class="span6">
+                                                <b>التي نجح بها : </b>13
+                                            </div>
+                                            
+                                                
+                                                
+                                                
+                                                    <div class="span6">
+                                                        <b>المعدل الفصلي :</b>
+                                                        3.31
+                                                    </div>
+                                                    <div class="span6">
+                                                        <b>المعدل التراكمي :</b>
+                                                        3.31
+                                                    </div>
+                                                
+                                            
+
+                                            <div class="span6">
+                                                <b>الوضع الأكاديمي للفصل الدراسي  :</b>
+                                                منتظم
+                                            </div>
+                                            <div class="span6"><b>
+                                                    المجموع التراكمي للساعات التي نجح بها :
+                                                </b>
+                                                13
+                                            </div>
+                                            <div class="span6"><b>
+                                                    المجموع التراكمي للساعات التي نجح بها  بعد حذف المعاد منها :
+                                                </b>
+                                                13
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                
+                            
+                            <hr>
+                        </div></caption>
+<thead>
+<tr>
+<th class="header">رقم المادة</th>
+<th class="header">اسم المادة</th>
+<th class="header">س.م</th>
+<th class="header">الامتحان الاول</th>
+<th class="header">الامتحان الثاني</th>
+<th class="header">اعمال الفصل </th>
+<th class="header"> العلامة النهائية بالرموز</th>
+<th class="header"> ملاحظات </th>
+<th class="header">ملاحظات</th></tr></thead>
+<tbody>
+<tr class="odd">
+<td>901111</td>
+<td>مختبر حاسوب(2)لطلبة كلية تكنولوجيا المعلومات</td>
+<td>1 </td>
+<td>
+                             
+                                0.0
+                            
+                        </td>
+<td>
+                             
+                                19.5
+                            
+                        </td>
+<td>
+                             
+                                30.0
+                            
+                        </td>
+<td>
+                                    
+                                        <div align="center"> 
+                                        
+                                            أ+
+                                         
+                                        </div>
+                                    
+                                </td>
+<td>
+                                      
+                          
+                           
+                                </td>
+<td> </td></tr>
+<tr class="even">
+<td>5001120</td>
+<td>اللغة العربية(1)</td>
+<td>3 </td>
+<td>
+                             
+                                0.0
+                            
+                        </td>
+<td>
+                             
+                                21.0
+                            
+                        </td>
+<td>
+                             
+                                20.0
+                            
+                        </td>
+<td>
+                                    
+                                        <div align="center"> 
+                                        
+                                            ب+
+                                         
+                                        </div>
+                                    
+                                </td>
+<td>
+                                      
+                          
+                           
+                                </td>
+<td> </td></tr>
+<tr class="odd">
+<td>5001121</td>
+<td>اللغةالانجليزية(1)</td>
+<td>3 </td>
+<td>
+                             
+                                0.0
+                            
+                        </td>
+<td>
+                             
+                                26.0
+                            
+                        </td>
+<td>
+                             
+                                20.0
+                            
+                        </td>
+<td>
+                                    
+                                        <div align="center"> 
+                                        
+                                            أ
+                                         
+                                        </div>
+                                    
+                                </td>
+<td>
+                                      
+                          
+                           
+                                </td>
+<td> </td></tr>
+<tr class="even">
+<td>5002161</td>
+<td>حاسوب(2)لطلبة كلية تكنولوجيا المعلومات</td>
+<td>3 </td>
+<td>
+                             
+                                0.0
+                            
+                        </td>
+<td>
+                             
+                                17.5
+                            
+                        </td>
+<td>
+                             
+                                19.0
+                            
+                        </td>
+<td>
+                                    
+                                        <div align="center"> 
+                                        
+                                            ب+
+                                         
+                                        </div>
+                                    
+                                </td>
+<td>
+                                      
+                          
+                           
+                                </td>
+<td> </td></tr>
+<tr class="odd">
+<td>5002262</td>
+<td>مبادىء نظم المعلومات</td>
+<td>3 </td>
+<td>
+                             
+                                0.0
+                            
+                        </td>
+<td>
+                             
+                                21.0
+                            
+                        </td>
+<td>
+                             
+                                20.0
+                            
+                        </td>
+<td>
+                                    
+                                        <div align="center"> 
+                                        
+                                            ب-
+                                         
+                                        </div>
+                                    
+                                </td>
+<td>
+                                      
+                          
+                           
+                                </td>
+<td> </td></tr></tbody></table>
+                </div>
+                
+                    
+                    
+                    
+                    
+                   
+                
+            
+    </div>
+
+                
+                    <div class="modal" tabindex="-1" role="dialog" id="myModal">
+                        <div class="modal-dialog" role="document">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title">الـــبـــريـــد الــــوارد</h5>
+                                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                        <span aria-hidden="true">×</span>
+                                    </button>
+                                </div>
+                                <div class="modal-body" id="old">
+                                </div>
+                                <div class="modal-footer">
+                                    <a href="https://student.aabu.edu.jo/nreg/ShowAllmsg.jsp" class="btn btn-primary" onclick="javascript:hideAlert();">
+                                        البريد الوارد  
+                                    </a>
+                                    <button type="button" class="btn btn-secondary" data-dismiss="modal">إغلاق </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+            
+
+
+ 
+<section class="foot col-lg-12 col-sm-12 col-xs-12 col-md-12"> 
+        <p class="copRight">Copyright © 2017 - AABU Computer Center </p></section>
+   
+        
+        <script src="./برنامج طالب_files/bootstrap.min.js.download"></script>
+    
+
+</body></html>
